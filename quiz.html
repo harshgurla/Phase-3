@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Master - Questions</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="quiz-section">
+            <!-- Quiz Header -->
+            <div class="quiz-header">
+                <div class="progress-container">
+                    <div class="progress-bar">
+                        <div id="progressFill" class="progress-fill"></div>
+                    </div>
+                    <span id="questionCounter" class="question-counter">Question 1 of 10</span>
+                </div>
+                <div id="scoreDisplay" class="score-display">Score: 0</div>
+            </div>
+
+            <!-- Quiz Content -->
+            <div class="quiz-content">
+                <div class="question-card">
+                    <h2 id="questionText" class="question-text">Loading question...</h2>
+                    <div id="choicesContainer" class="choices-container">
+                        <!-- Choices will be dynamically inserted here -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quiz Controls -->
+            <div class="quiz-controls">
+                <button id="nextBtn" class="next-btn" style="display: none;">
+                    Next Question
+                    <span class="btn-arrow">→</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
